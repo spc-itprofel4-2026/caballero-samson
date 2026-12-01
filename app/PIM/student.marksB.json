@@ -1,0 +1,9 @@
+{
+  "entity": "Student",
+  "marks": [
+    { "target": "Student", "mark": "tableName", "value": "portal_student_records" },
+    { "target": "email", "mark": "unique", "value": true },
+    { "target": "fullName", "mark": "size", "value": 150 },
+    { "target": "email", "mark": "size", "value": 120 }
+  ]
+}

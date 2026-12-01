@@ -1,0 +1,9 @@
+{
+  "entity": "Student",
+  "marks": [
+    { "target": "Student", "mark": "tableName", "value": "sis_students" },
+    { "target": "studentNumber", "mark": "unique", "value": true },
+    { "target": "studentNumber", "mark": "size", "value": 20 },
+    { "target": "fullName", "mark": "size", "value": 100 }
+  ]
+}
