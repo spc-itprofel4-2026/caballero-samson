@@ -1,0 +1,10 @@
+{
+  "entity": "Student",
+  "fields": [
+    { "name": "studentNumber", "type": "text", "required": true },
+    { "name": "fullName", "type": "text", "required": true },
+    { "name": "email", "type": "text", "required": false },
+    { "name": "enrolledOn", "type": "date", "required": true },
+    { "name": "isActive", "type": "yesno", "required": false }
+  ]
+}
